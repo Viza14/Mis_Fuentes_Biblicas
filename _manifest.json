@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "folders": 5,
+    "downloaded": 0,
+    "skipped": 0,
+    "failed": 0,
+    "bytes": 0
+  },
+  "count": 2,
+  "files": [
+    {
+      "category": "General",
+      "relPath": "index_Biblia.md",
+      "name": "index_Biblia.md",
+      "id": "16Fjp7QzAPLbIu_oemAdhAVf92C181lku"
+    },
+    {
+      "category": "General",
+      "relPath": "Diario.md",
+      "name": "Diario.md",
+      "id": "1-zbkDNpGYqEdyEV_tULKeJhs4HbmRLl8"
+    }
+  ]
+}
